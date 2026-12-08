@@ -49,6 +49,22 @@
   "overrides": {
     "monaco-editor": {
       "dompurify": "3.5.1"
+    },
+    "@jest/reporters@30.5.2": {
+      "glob": "14.0.6"
+    },
+    "jest-config@30.5.2": {
+      "glob": "14.0.6"
+    },
+    "jest-runtime@30.5.2": {
+      "glob": "14.0.6"
+    },
+    "test-exclude@7.0.2": {
+      "glob": "14.0.6",
+      "minimatch": "11.0.11"
+    },
+    "nodemon@^3.1.14": {
+      "minimatch": "11.0.11"
     }
   }
 }
