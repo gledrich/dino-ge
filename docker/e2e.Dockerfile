@@ -1,6 +1,6 @@
 ARG NODE_VERSION=26.13.0
 FROM node:${NODE_VERSION}-bookworm-slim AS node-runtime
-FROM mcr.microsoft.com/playwright:v1.64.1-noble
+FROM mcr.microsoft.com/playwright:v1.65.2-noble
 
 ARG NODE_VERSION
 COPY --from=node-runtime /usr/local/bin/node /usr/local/bin/node
