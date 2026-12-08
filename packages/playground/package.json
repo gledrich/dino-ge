@@ -34,7 +34,7 @@
     "@vitejs/plugin-react": "^6.2.1",
     "acorn": "^8.19.0",
     "concurrently": "^10.0.6",
-    "dompurify": "3.4.17",
+    "dompurify": "3.5.0",
     "monaco-editor": "0.57.0",
     "nodemon": "^3.1.14",
     "oxc-transform-react": "~0.156.0",
